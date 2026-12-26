@@ -1,0 +1,9 @@
+{
+  "main": [
+    "main.Box.__init__",
+    "main.a"
+  ],
+  "main.Box.__init__": [],
+  "main.a": [],
+  "main.b": []
+}

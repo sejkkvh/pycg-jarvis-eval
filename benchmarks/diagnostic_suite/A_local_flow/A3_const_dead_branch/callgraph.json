@@ -1,0 +1,10 @@
+{
+  "main": [
+    "main.run"
+  ],
+  "main.run": [
+    "main.b"
+  ],
+  "main.a": [],
+  "main.b": []
+}

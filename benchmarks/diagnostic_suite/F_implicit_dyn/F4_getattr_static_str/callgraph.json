@@ -1,0 +1,8 @@
+{
+  "main": [
+    "<builtin>.getattr",
+    "main.Service.target"
+  ],
+  "main.Service.target": [],
+  "main.Service.other": []
+}

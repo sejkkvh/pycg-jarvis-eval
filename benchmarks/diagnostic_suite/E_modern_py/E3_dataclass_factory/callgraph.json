@@ -1,0 +1,13 @@
+{
+  "main": [
+    "dataclasses.dataclass",
+    "dataclasses.field",
+    "main.Cfg.__init__",
+    "main.a"
+  ],
+  "main.Cfg.__init__": [
+    "main.make_cb"
+  ],
+  "main.make_cb": [],
+  "main.a": []
+}

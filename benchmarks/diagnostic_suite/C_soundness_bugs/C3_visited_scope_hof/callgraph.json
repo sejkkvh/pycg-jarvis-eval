@@ -1,0 +1,11 @@
+{
+  "main": [
+    "main.apply"
+  ],
+  "main.apply": [
+    "main.a",
+    "main.b"
+  ],
+  "main.a": [],
+  "main.b": []
+}

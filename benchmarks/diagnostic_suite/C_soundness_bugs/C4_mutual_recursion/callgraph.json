@@ -1,0 +1,11 @@
+{
+  "main": [
+    "main.ping"
+  ],
+  "main.ping": [
+    "main.pong"
+  ],
+  "main.pong": [
+    "main.ping"
+  ]
+}

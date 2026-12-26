@@ -1,0 +1,9 @@
+{
+  "main": [
+    "main.idf",
+    "main.a"
+  ],
+  "main.idf": [],
+  "main.a": [],
+  "main.b": []
+}

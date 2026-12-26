@@ -1,0 +1,14 @@
+{
+  "main": [
+    "main.Holder.__init__",
+    "main.Holder.update",
+    "main.Holder.fire"
+  ],
+  "main.Holder.__init__": [],
+  "main.Holder.update": [],
+  "main.Holder.fire": [
+    "main.b"
+  ],
+  "main.a": [],
+  "main.b": []
+}

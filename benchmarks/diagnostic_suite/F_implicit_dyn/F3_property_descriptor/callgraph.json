@@ -1,0 +1,13 @@
+{
+  "main": [
+    "<builtin>.property",
+    "<builtin>.property.setter",
+    "main.Item.val"
+  ],
+  "main.Item.val": [
+    "main.on_get",
+    "main.on_set"
+  ],
+  "main.on_get": [],
+  "main.on_set": []
+}

@@ -1,0 +1,9 @@
+{
+  "main": [
+    "main.worker"
+  ],
+  "main.worker": [
+    "main.helper"
+  ],
+  "main.helper": []
+}

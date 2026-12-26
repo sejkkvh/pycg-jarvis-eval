@@ -1,0 +1,10 @@
+{
+  "main": [
+    "main.Mgr.__enter__",
+    "main.Mgr.work",
+    "main.Mgr.__exit__"
+  ],
+  "main.Mgr.__enter__": [],
+  "main.Mgr.work": [],
+  "main.Mgr.__exit__": []
+}
